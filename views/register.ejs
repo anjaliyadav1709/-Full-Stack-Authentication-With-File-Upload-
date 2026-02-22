@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #0f172a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+            font-family: 'Inter', sans-serif;
+        }
+        .form-container {
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 500px;
+            border: 1px solid #334155;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .form-control {
+            background: #0f172a !important;
+            border: 1px solid #334155 !important;
+            color: white !important;
+            padding: 12px;
+            border-radius: 10px;
+        }
+        .form-control:focus {
+            border-color: #3b82f6 !important;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2) !important;
+        }
+        label { margin-bottom: 8px; font-weight: 500; color: #94a3b8; }
+        .btn-submit {
+            background: #3b82f6;
+            border: none;
+            padding: 14px;
+            font-weight: 600;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        .btn-submit:hover { background: #2563eb; }
+        .login-link { color: #3b82f6; text-decoration: none; }
+        .login-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2 class="text-center mb-4">Create Account</h2>
+        <form action="/register" method="post" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label>Full Name</label>
+                <input type="text" name="name" class="form-control" placeholder="John Doe" required>
+            </div>
+            <div class="mb-3">
+                <label>Email Address</label>
+                <input type="email" name="email" class="form-control" placeholder="john@example.com" required>
+            </div>
+            <div class="mb-3">
+                <label>Password</label>
+                <input type="password" name="password" class="form-control" placeholder="••••••••" required>
+            </div>
+            <div class="mb-4">
+                <label>Profile Picture</label>
+                <input type="file" name="file" class="form-control" required>
+            </div>
+            <div class="d-grid">
+                <button class="btn btn-primary btn-submit">Sign Up</button>
+            </div>
+            <p class="text-center mt-4 mb-0" style="color: #94a3b8;">
+                Already have an account? <a href="/" class="login-link">Login</a>
+            </p>
+        </form>
+    </div>
+</body>
+</html>
